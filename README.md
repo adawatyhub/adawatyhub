@@ -1,16 +1,17 @@
-## Hi there 👋
+# Adawaty Hub
 
-<!--
-**adawatyhub/adawatyhub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Adawaty Hub logo](adawaty-hub-youtube-profile-800.jpg)
 
-Here are some ideas to get you started:
+**Free tools and stories from Egypt** — currency, prayer times, VAT, salary tools and more.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Website: https://adawatyhub.com/en
+- Mastodon: https://mastodon.social/@adawatyhub
+- WordPress: https://adawatyhub.wordpress.com
+
+## Welcome video
+
+[Watch the Adawaty Hub intro video](adawaty-shorts-en-10s.mp4)
+
+
+https://github.com/user-attachments/assets/edeef3ac-4686-4ef5-a7db-088f9ac1431e
+
